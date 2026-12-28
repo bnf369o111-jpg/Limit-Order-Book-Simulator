@@ -4,7 +4,6 @@
 
 using Price =  std::int64_t;
 
-
 struct Order { 
     int id ; 
     char side ; 

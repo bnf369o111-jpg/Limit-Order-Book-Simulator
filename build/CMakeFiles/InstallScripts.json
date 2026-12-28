@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/liberator/order-book-project/lob-simulator/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
