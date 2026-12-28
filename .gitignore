@@ -1,0 +1,10 @@
+# build output
+build/
+
+# generated market data
+data/
+*.itch
+
+# editor and Mac files
+.vscode/
+.DS_Store
