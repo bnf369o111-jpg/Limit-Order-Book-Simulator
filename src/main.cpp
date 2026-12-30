@@ -15,6 +15,7 @@ static void printPrice(int cents) {
 }
 
 static int run(const char* path, const char* stock) {
+
     using Clock = std::chrono::steady_clock;
     MappedFile file(path);
     Engine engine(stock, 1000000);              // room for 1 million waiting orders
@@ -73,18 +74,22 @@ static int run(const char* path, const char* stock) {
               << "p99.9 " << percentile(99.9) << "\n"
               << "max   " << times.back() << "\n";
     return 0;
+
 }
 
 int main(int argc, char* argv[]) {
+
     if (argc != 3) {
         std::cerr << "Usage: " << argv[0] << " <itch file> <stock>\n"
                   << "Like:  " << argv[0] << " data/sample.itch AAPL\n";
         return 1;
     }
+    
     try {
         return run(argv[1], argv[2]);
     } catch (const std::exception& e) {
         std::cerr << e.what() << "\n";
         return 1;
     }
+
 }
